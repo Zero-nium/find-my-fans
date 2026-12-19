@@ -32,4 +32,4 @@ Drafts only. Public contact routes only. Every metric sourced and dated. Geo and
 
 ## Licence
 
-To be decided by the owner before publication.
+MIT. See [LICENSE](LICENSE).
