@@ -112,3 +112,12 @@ Geo and language are hard qualifiers, not scoring niceties. State for every entr
 - Compensation floor heuristic: flag below floor if estimated creator earnings from the campaign are under US$100 (or local equivalent / user-set floor), recommend fixed fee, fee-plus-bonus, or honest access/copy-only. State floor used; user budget overrides.
 - State management: agent is stateless between runs unless given a file/store; output tracking template/schema for user to keep, never imply internal ongoing tracking.
 - Required capabilities: web search, page extraction/fetch, and calculation (code interpreter or shown arithmetic). If a capability is missing, state which verification steps cannot be completed and cap tiers accordingly.
+- Required capabilities: web search, page extraction/fetch, and calculation (code interpreter or shown arithmetic). If a capability is missing, state which verification steps cannot be completed and cap tiers accordingly.
+
+## Regression fixes 2026-12-19
+- Compensation floor localised: floor = min(US$100, 15% of monthly minimum wage in creator geo), per campaign booking, net of fees; state period, currency, wage anchor and threshold distance. Near-threshold results labelled borderline, not binary. This supersedes flat US$100.
+- Part 2 table must list every conditional with mandated row schema (name, link, tier, missing fact, fit evidence link, contact route, geo/language); top-5 rich cap is presentation only, never shortlist size.
+- Part 3 drafts may be empty at zero strict yield; never backfill with conditional drafts unless bracketed as conditional with missing fact stated.
+- Aggregator-only evidence caps at candidate, not conditional.
+- Shared-gap counting: a gap shared across entries counts once per entry for tiering; state shared gaps separately.
+- Owner-verification conditional: where only the owner/creator can close the gap (analytics, media kit), label as such with exact ask.
