@@ -58,3 +58,16 @@ When the user reports back, track would-pitch rate, reply rate, delivery rate, t
 - Audience geo unknown counts as a missing fact only when the campaign is geo-targeted; otherwise flag it without tier penalty.
 - Newsletter/podcast bands: newsletter 1k-50k subscribers with stated open rate; podcast 500-50k downloads/episode where public, otherwise candidate until owner-verified. Mode 2 brands tier by same pitch-ready/conditional/candidate definitions.
 - Comp floor conventions: monthly minimum wage in creator geo, converted at spot FX on run date, stated in output.
+
+## Semantics clarifications
+- Unknown geo: unknown is neither pass nor mismatch. Geo-targeted campaign: unknown audience geo = conditional with owner-verification ask. Non-targeted: flag, no tier penalty, no geo-specific claims. Known mismatch = excluded.
+- Engagement: scored component with flags, not a hard gate. Indicative floors: comments/views under 0.1% or likes/views under 1% on recent posts = flag for bot/pod review; absence of comments at nano scale is not exclusion.
+- Brand safety: risk flag, not gate, except illegal/unsafe categories. Undisclosed gambling/crypto promotion = flag with evidence, user decides.
+- Contact tiers: public business contact > programme form > DM open > unreachable. Unreachable entries listed for reference, counted in examined pool, never pitch-ready.
+- Platform yield expectations: YouTube/Twitch verifiable publicly, highest conditional yield; TikTok/Instagram login-walled, expect candidate-heavy output without logged-in access; podcast/newsletter metrics owner-held, conditional ceiling. State expected yield by platform in summary.
+- Clocks: activity = posted/streamed within 30 days. Metric freshness = evidence under 90 days. Metric window: median of last 10 posts/videos or last 90 days, whichever stated; stale window caps at conditional.
+- Volume cap applies to drafts prepared and user-approved sends recommended per day, never agent sending.
+- Existing partner: partner with the brand itself = exclude from cold outreach; partner with competitor = flag, not exclude, note conflict/exclusivity check.
+- Evaluation: track cost/time per pitch-ready and per conditional, reply rate by tier, delivery rate, which qualifier predicted delivery. Feedback schema in tracking template.
+- Pitch terms block: deliverable spec, usage rights, exclusivity, revisions, payment terms, disclosure - one line each, explicit.
+- Cross-run dedupe requires user to pass prior tracking CSV back in; without it, no dedupe is claimed.
