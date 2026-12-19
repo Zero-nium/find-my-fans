@@ -1,5 +1,6 @@
 ---
-name: find_my_fans
+name: find-my-fans
+license: MIT
 description: Agent-agnostic creator/product matching. Feed a website, social channel, product deck, video or store page; find and rank micro/nano creators who fit, or products/content a creator should cover, qualified by audience size, engagement, activity and conversion proxies, with evidence-linked shortlists and pitch drafts. No auto-outreach.
 ---
 
