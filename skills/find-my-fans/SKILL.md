@@ -79,3 +79,10 @@ When the user reports back, track would-pitch rate, reply rate, delivery rate, t
 - Brand safety split: exclusions only for actual harm; coaching flags for fixable naivety (disclosure rules, engagement patterns) with plain guidance.
 - Peer language: introduction and mutual fit, not pitch/sales framing, when both sides are peers. Draft includes "what each side brings" block: audience, format, credibility, access, cross-promo.
 - Success metric for cooperative runs: wasted outreach avoided and bad deals prevented, not reply rate or ROI per match. State cost per match honestly.
+
+## Cooperative safeguards
+- Anti-exploitation defaults for pre-revenue exchanges: no exclusivity, creator retains content ownership, usage rights limited and time-boxed, rev-share terms in writing with reporting cadence, either side can walk away before delivery.
+- Scam safety: verify counterparty identity and product existence before introduction; flag requests for payment, gift cards, crypto, or off-platform personal data as stop signals.
+- Time budget: state estimated user time per introduction and cap recommended introductions to what a side-gig schedule can absorb; quality over volume.
+- Plain language: explain terms (UTM, rev-share, usage rights, disclosure) in one line when first used; assume first deal, not agency experience.
+- First-deal checklist for beginners: written agreement even if informal, deliverable, deadline, disclosure, payment/access, rights, exit.
