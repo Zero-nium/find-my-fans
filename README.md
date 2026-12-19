@@ -33,3 +33,13 @@ Drafts only. Public contact routes only. Every metric sourced and dated. Geo and
 ## Licence
 
 MIT. See LICENSE.
+
+## Who this is for
+
+Not brands with five-figure marketing budgets, collabs lined up, or a backlog of paid partnerships. This is for the 90%+ who make almost nothing and are trying to find a way: creators with a trickle of ad revenue, people building pre-revenue products, side gigs and side projects.
+
+At that level the economics are cooperative, not extractive. A micro creator covering a pre-revenue game, app or small brand - both sides gain audience, proof and portfolio. All ships raising with the tide. The alternative for these users is not a paid agency; it is nothing, or hours of manual searching they do not have.
+
+Verification was the expensive part, and it is the part AI makes cheap. What was irrational at human hourly rates is near-zero marginal cost for an agent - as long as the agent is honest about what it could and could not verify. That honesty is what this skill is built around.
+
+As gig and creator economies change and career paths become less secure, more people will need alternatives. This is a tool for them.
