@@ -86,3 +86,12 @@ When the user reports back, track would-pitch rate, reply rate, delivery rate, t
 - Time budget: state estimated user time per introduction and cap recommended introductions to what a side-gig schedule can absorb; quality over volume.
 - Plain language: explain terms (UTM, rev-share, usage rights, disclosure) in one line when first used; assume first deal, not agency experience.
 - First-deal checklist for beginners: written agreement even if informal, deliverable, deadline, disclosure, payment/access, rights, exit.
+
+## Cooperative branch fixes
+- Capacity is declared by user or evidenced (pricing, programme terms, stated budget); never infer pre-revenue from solo/indie/small. Unknown capacity = ask or default to standard comp-floor branch, not barter. Side-gig creators not assumed to accept non-cash.
+- Low-confidence changes presentation only, never tier; low-confidence entries listed separately, unranked against scored entries.
+- Barter valuation: cap deliverables, no exclusivity, time-boxed usage; already-free access has zero access value; state time cost both sides; non-cash value cannot justify uncapped asks.
+- Brand safety: exclusions = hate, illegal/unsafe, undisclosed gambling/crypto schemes, repeated undisclosed paid promotion after guidance. Coaching only first-time fixable naivety; second occurrence exclusion. This line governs over earlier flag wording.
+- Peer framing changes tone only: disclosure, terms, cash honesty, no guaranteed coverage, drafts rules all apply; no collab/partnership wording implying endorsement or substituting disclosure.
+- Access-only: state honestly, name floor unmet, no rev-share maths. Hourly-wage geos: state hours assumption, spot FX, rate.
+- Cooperative success: report outreach recommended vs examined and deals recommended against with reasons; cost per match = research time per conditional-or-better. Reply tracking still applies.
