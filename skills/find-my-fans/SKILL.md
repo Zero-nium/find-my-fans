@@ -104,3 +104,11 @@ Geo and language are hard qualifiers, not scoring niceties. State for every entr
 - Invented/hypothetical inputs tagged as such and excluded from yield statistics.
 - Recycled entities: if an entity appeared in a prior run, say so; do not present as fresh discovery.
 - Yield claims in any public material use strict definitions with judge/failure taxonomy alongside.
+- Fit evidence minimum 2-3 linked items.
+
+## External review refinements 2026-12-19
+- Shortlist size: target up to 20, max 30, strictly capped by actual pitch-ready/conditional yield. If only 3 qualify, output 3. State examined pool and exact yield. This supersedes "default 20".
+- Output structure for token limits: Part 1 executive summary + top 5 pitch-ready/conditional rich entries; Part 2 remaining shortlist as compact table/CSV; Part 3 top-5 pitch drafts (pitch-ready only); Part 4 tracking template CSV headers. Offer continuation/file output for large runs.
+- Compensation floor heuristic: flag below floor if estimated creator earnings from the campaign are under US$100 (or local equivalent / user-set floor), recommend fixed fee, fee-plus-bonus, or honest access/copy-only. State floor used; user budget overrides.
+- State management: agent is stateless between runs unless given a file/store; output tracking template/schema for user to keep, never imply internal ongoing tracking.
+- Required capabilities: web search, page extraction/fetch, and calculation (code interpreter or shown arithmetic). If a capability is missing, state which verification steps cannot be completed and cap tiers accordingly.
