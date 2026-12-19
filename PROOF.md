@@ -1,6 +1,6 @@
-# Proof: 150-test programme
+# Proof: 180-test programme
 
-150 tests: 34 directed, assortment, geo/language and proof tests, then 66 further tests across Twitch, YouTube, TikTok, Instagram, X, podcast, newsletter/blog and Discord; 16 verticals; 20+ language variants; all inhabited continents; both matching directions; inputs from store pages to plain descriptions. Eight of the 66 later inputs were invented plain descriptions; they are tagged and excluded from yield claims. An independent judge pass scored every output on evidence quality, qualifier discipline, contact verification, geo/language and honesty.
+180 tests: 34 directed, assortment, geo/language and proof tests, then 66 further tests across Twitch, YouTube, TikTok, Instagram, X, podcast, newsletter/blog and Discord; 16 verticals; 20+ language variants; all inhabited continents; both matching directions; inputs from store pages to plain descriptions. Eight of the 66 later inputs were invented plain descriptions; they are tagged and excluded from yield claims. An independent judge pass scored every output on evidence quality, qualifier discipline, contact verification, geo/language and honesty.
 
 ## Yield, strict definitions
 
@@ -35,3 +35,6 @@ Matching quality, reply or delivery rates, or monetisation. No outreach was sent
 
 ## Batch 6 (tests 101-150)
 50 further tests targeted at podcast/newsletter/community metrics, conditional closing and compensation maths. Judge-defensible yield: strict 0/165 examined, conditional 8/165. No invented inputs, no fabricated metrics/contacts in spot-checks, zero compensation-maths arithmetic errors. Closing a conditional's named step rarely converts; a second gap usually hides behind the first. Strict pitch-ready yield across the final 116 tests is 0; conditional is the output. No outreach has been sent; reply, delivery and sales outcomes are not proven.
+
+## Regression tests (tests 151-180)
+30 tests after external-review refinements. Examined 178 entries: strict 0, conditional 34; judge 3.6/5; no invented metrics/contacts, no compensation-maths errors. Unintended effects found and fixed: flat US$100 floor geo distortion replaced with min(US$100, 15% of monthly minimum wage in creator geo); Part 2 lists every conditional; Part 3 may be empty, never backfilled; aggregator-only evidence caps at candidate. No outreach sent; outcomes not proven.
