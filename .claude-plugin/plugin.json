@@ -1,0 +1,8 @@
+{
+  "name": "find-my-fans",
+  "description": "Agent-agnostic creator/product matching: rank micro/nano creators for a product, or products/content for a creator, qualified by audience, engagement, activity, geo/language and conversion proxies, with evidence-linked shortlists and pitch drafts. No auto-outreach.",
+  "version": "1.0.0",
+  "author": { "name": "Sean Dudley" },
+  "license": "MIT",
+  "homepage": "https://github.com/Zero-nium/find-my-fans"
+}
