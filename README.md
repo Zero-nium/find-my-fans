@@ -4,7 +4,7 @@ An agent-agnostic skill for matching products to micro/nano creators, or creator
 
 ## Why it exists
 
-Matching is easy. Qualification is the hard part. Across 100 tests, the binding constraint was never finding plausible names - it was verifying, from primary sources, that a creator is recently active, genuinely engaged, a real fit, reachable through a public contact route, and eligible on geography and language. This skill is built around that verification discipline, and around reporting honestly when it cannot be completed.
+Matching is easy. Qualification is the hard part. Across 150 tests, the binding constraint was never finding plausible names - it was verifying, from primary sources, that a creator is recently active, genuinely engaged, a real fit, reachable through a public contact route, and eligible on geography and language. This skill is built around that verification discipline, and around reporting honestly when it cannot be completed.
 
 ## What it outputs
 
@@ -18,7 +18,7 @@ Conditional means exactly one named verification step is missing, stated explici
 
 ## The honest headline from testing
 
-100 tests across 8 channels, 16 verticals and 20+ language variants, with an independent judge pass over every output. In the final 66 tests, strict pitch-ready yield was 0 of 215 entries examined. Conditional entries - one verification step away - are the real output. No fabricated metrics or contacts were found in judge spot-checks.
+150 tests across 8 channels, 16 verticals and 20+ language variants, with an independent judge pass over every output. In the final 66 tests, strict pitch-ready yield was 0 of 215 entries examined. Conditional entries - one verification step away - are the real output. No fabricated metrics or contacts were found in judge spot-checks.
 
 That is proof of a disciplined qualification process with honest failure reporting. It is not proof of matching quality, reply rates, delivery rates or monetisation: no outreach was sent during testing. Full numbers, judge scores and the failure taxonomy are in [PROOF.md](PROOF.md).
 
@@ -32,4 +32,4 @@ Drafts only. Public contact routes only. Every metric sourced and dated. Geo and
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+To be decided by the owner before publication.
