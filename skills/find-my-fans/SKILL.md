@@ -71,3 +71,11 @@ When the user reports back, track would-pitch rate, reply rate, delivery rate, t
 - Evaluation: track cost/time per pitch-ready and per conditional, reply rate by tier, delivery rate, which qualifier predicted delivery. Feedback schema in tracking template.
 - Pitch terms block: deliverable spec, usage rights, exclusivity, revisions, payment terms, disclosure - one line each, explicit.
 - Cross-run dedupe requires user to pass prior tracking CSV back in; without it, no dedupe is claimed.
+
+## Cooperative / pre-revenue branch
+- Counterparty capacity field both sides: pre-revenue / side-gig / has budget. Branch comp advice on it.
+- Both sides pre-revenue: no fixed-fee recommendation. Output barter/access/cross-promotion exchange: what each side gives and gets, expected cash value stated plainly (likely near zero), non-cash value (audience, portfolio, relationship, proof). Name that the floor cannot be met and why the exchange is or is not worth doing.
+- Signal quality: sub-threshold channels (noisy medians, no affiliate history) get low-confidence marks, not low scores; absence of signal does not demote below longer-established creators. Verification checklist instead of score where signal is thin.
+- Brand safety split: exclusions only for actual harm; coaching flags for fixable naivety (disclosure rules, engagement patterns) with plain guidance.
+- Peer language: introduction and mutual fit, not pitch/sales framing, when both sides are peers. Draft includes "what each side brings" block: audience, format, credibility, access, cross-promo.
+- Success metric for cooperative runs: wasted outreach avoided and bad deals prevented, not reply rate or ROI per match. State cost per match honestly.
