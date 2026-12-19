@@ -1,6 +1,6 @@
-# Proof: 100-test programme
+# Proof: 150-test programme
 
-100 tests: 34 directed, assortment, geo/language and proof tests, then 66 further tests across Twitch, YouTube, TikTok, Instagram, X, podcast, newsletter/blog and Discord; 16 verticals; 20+ language variants; all inhabited continents; both matching directions; inputs from store pages to plain descriptions. Eight of the 66 later inputs were invented plain descriptions; they are tagged and excluded from yield claims. An independent judge pass scored every output on evidence quality, qualifier discipline, contact verification, geo/language and honesty.
+150 tests: 34 directed, assortment, geo/language and proof tests, then 66 further tests across Twitch, YouTube, TikTok, Instagram, X, podcast, newsletter/blog and Discord; 16 verticals; 20+ language variants; all inhabited continents; both matching directions; inputs from store pages to plain descriptions. Eight of the 66 later inputs were invented plain descriptions; they are tagged and excluded from yield claims. An independent judge pass scored every output on evidence quality, qualifier discipline, contact verification, geo/language and honesty.
 
 ## Yield, strict definitions
 
@@ -32,3 +32,6 @@ Early batches 1.7-3.8 as the spec hardened; final batches 3.2-4.0, with the weak
 ## What this does not prove
 
 Matching quality, reply or delivery rates, or monetisation. No outreach was sent, pools were agent-chosen, and there is no precision/recall measurement. The claim is narrower: a qualification process that verifies before it recommends, and says so when it cannot.
+
+## Batch 6 (tests 101-150)
+50 further tests targeted at podcast/newsletter/community metrics, conditional closing and compensation maths. Judge-defensible yield: strict 0/165 examined, conditional 8/165. No invented inputs, no fabricated metrics/contacts in spot-checks, zero compensation-maths arithmetic errors. Closing a conditional's named step rarely converts; a second gap usually hides behind the first. Strict pitch-ready yield across the final 116 tests is 0; conditional is the output. No outreach has been sent; reply, delivery and sales outcomes are not proven.
